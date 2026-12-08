@@ -1,6 +1,6 @@
 [package]
 name = "billiards"
-version = "0.1.0"
+version = "1.0.2"
 description = "Desktop wrapper for the billiards web game"
 authors = ["tailuge"]
 license = "MIT"

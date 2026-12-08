@@ -1,14 +1,14 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Billiards",
-  "version": "0.1.0",
+  "productName": "billiards",
+  "version": "1.0.2",
   "identifier": "com.tailuge.billiards",
   "build": {
     "frontendDist": "https://billiards.tailuge.workers.dev/lobby",
     "devUrl": "https://billiards.tailuge.workers.dev/lobby"
   },
   "app": {
-    "enableGTKAppId": true,
+    "enableGTKAppId": false,
     "windows": [
       {
         "label": "main",

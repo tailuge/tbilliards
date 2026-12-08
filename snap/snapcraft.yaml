@@ -1,6 +1,6 @@
 name: billiards
 base: core22
-version: '0.1.0'
+version: '1.0.2'
 summary: Desktop wrapper for the billiards web game
 description: |
   A minimal Tauri v2 desktop application wrapper that connects to the online
